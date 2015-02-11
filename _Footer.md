@@ -1,7 +1,5 @@
-INSTALLER DES APPLICATIONS ANDROID SUR PC, C'EST POSSIBLE: NOTRE GUIDE
+# INSTALLER DES APPLICATIONS ANDROID SUR PC, C'EST POSSIBLE: NOTRE GUIDE
   
-Auteur : Frederic Pailliot
-Publié le 05/02/2014 Laisser un avis
 Installer des applications Android sur PC, c'est possible: Notre guide
 Ah, qui n'a pas rêvé de passer sa pause déjeuner devant Clash of Clans ou d'utiliser Shazam sur son Pc portable le jour où l'on a justement oublié son téléphone sur la commode de l'entrée? Eh bien c'est possible, et même très facile, à condition d'avoir un peu de temps et un ordinateur suffisamment puissant pour faire tourner les émulateurs ou machines virtuelles qui permettent de lancer le système d'exploitation de Google, jusque là réservé aux mobiles et tablettes.
 
@@ -81,4 +79,4 @@ Et Aussi Youwave, qui est payant mais disponible à l'essai pendant 15 jours.
 Retrouvez le meilleur du mobile dans notre catégorie applications Android, iOS et WindowsPhone
 
 
-sources : http://www.logitheque.com/articles/installer_des_applications_android_sur_pc_c_est_possible_notre_guide_547.htm
+### sources : http://www.logitheque.com/articles/installer_des_applications_android_sur_pc_c_est_possible_notre_guide_547.htm
