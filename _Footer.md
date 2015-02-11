@@ -79,3 +79,6 @@ Et Aussi Youwave, qui est payant mais disponible à l'essai pendant 15 jours.
  
 
 Retrouvez le meilleur du mobile dans notre catégorie applications Android, iOS et WindowsPhone
+
+
+sources : http://www.logitheque.com/articles/installer_des_applications_android_sur_pc_c_est_possible_notre_guide_547.htm
